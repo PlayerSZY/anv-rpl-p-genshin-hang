@@ -1,0 +1,258 @@
+=== GPU HANG: ecode 12:1:859ffdfb, in YuanShen.exe [7120] — i915 error-state summary ===
+(full decoded error state: 10,592,505 lines; long memory dumps omitted)
+
+--- header / registers / ring (lines 1-160, lines >300 chars omitted) ---
+GPU HANG: ecode 12:1:859ffdfb, in YuanShen.exe [7120]
+Kernel: 7.3.9-zen1-1-zen x86_64
+Time: 1797752441 s 1995 us
+Boottime: 2623 s 17042 us
+Uptime: 2621 s 902169 us
+Capture: 4297290240 jiffies; 330096 ms ago
+Active process (on ring rcs0): YuanShen.exe [7120]
+Reset count: 0
+Suspend count: 0
+Platform: ALDERLAKE_P
+Subplatform: 0x1
+PCI ID: 0xa7a0
+Detected GEN12 chipset
+PCI Revision: 0x04
+PCI Subsystem: 1ee7:2040
+IOMMU enabled?: 1
+RPM wakelock: yes
+PM suspended: no
+GT awake: yes
+CS timestamp frequency: 0 Hz, 0 ns
+EIR: 0x00000000
+PGTBL_ER: 0x00000000
+GTIER[0]: 0x09090909
+GTIER[1]: 0x09090909
+GTIER[2]: 0x80000000
+GTIER[3]: 0x00000000
+GTIER[4]: 0x000e0000
+GTIER[5]: 0x00000000
+  fence[0] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[1] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[2] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[3] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[4] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[5] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[6] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[7] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[8] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[9] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[10] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[11] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[12] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[13] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[14] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[15] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[16] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[17] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[18] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[19] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[20] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[21] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[22] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[23] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[24] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[25] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[26] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[27] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[28] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[29] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[30] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+  fence[31] = 00000000
+    invalid, x-tiled, pitch: 128, start: 0x00000000, size: 524288
+FORCEWAKE: 0xefff0001
+FAULT_TLB_DATA: 0x0000001c 0x87408031
+    Address 0x0000c87408031000 GGTT
+AUX_ERR_DBG: 0x00000000
+  SFC_DONE[0]: 0x000000ff
+  SFC_DONE[1]: 0x00000000
+  GAM_DONE: 0xffbfffff
+rcs0 command stream:
+  CCID:  0x00000080
+  START: 0xfedc7000
+  HEAD:  0x05e02ec8 [0x00002e48]
+    head = 0x00002ec8, wraps = 47
+  TAIL:  0x000039a8 [0x00002ed0, 0x00002f20]
+  CTL:   0x00003001
+    len=16384, enabled
+  MODE:  0x00000000
+  HWS:   0xfedfe000
+  ACTHD: 0x00000007 3f731b50
+    at ring: 0x00000004
+  IPEIR: 0x00000000
+  IPEHR: 0x7a000204
+  ESR:   0x00000000
+  INSTDONE: 0xff9fffff
+    busy: SDE
+    busy: CS
+  SC_INSTDONE: 0xfbffff80
+  SAMPLER_INSTDONE[0][0]: 0xffffffff
+  SAMPLER_INSTDONE[0][1]: 0xfffffbff
+  SAMPLER_INSTDONE[0][2]: 0xffffffff
+  SAMPLER_INSTDONE[0][3]: 0xffffffff
+  SAMPLER_INSTDONE[0][4]: 0xffffffff
+  ROW_INSTDONE[0][0]: 0x8610f87d
+  ROW_INSTDONE[0][1]: 0x8610f83d
+  ROW_INSTDONE[0][2]: 0xffffffff
+  ROW_INSTDONE[0][3]: 0xffffffff
+  ROW_INSTDONE[0][4]: 0xffffffff
+  SC_INSTDONE_EXTRA: 0xfbffffff
+  SC_INSTDONE_EXTRA2: 0xfbffffff
+  batch: [0x00000007_3fa00000, 0x00000007_3fc00000]
+  BBADDR: 0x00000007_3f731b51
+  BB_STATE: 0x00000020
+  INSTPS: 0x00009080
+  INSTPM: 0x00000000
+  FADDR: 0x00000007 3f731d40
+  RC PSMI: 0x00001090
+  FAULT_REG: 0x00000000
+  NOPID: 0x00000000
+  EXCC: 0x00000000
+  CMD_CCTL: 0x00000306
+  CSCMDOP: 0x7a000004
+  CTX_SR_CTL: 0x00000008
+  DMA_FADDR_HI: 0x00000007
+  DMA_FADDR_LO: 0x3f731d40
+  GFX_MODE: 0x00000008
+  PDP0: 0x00000001e2dbb000
+  PDP1: 0x0000000000000000
+  PDP2: 0x0000000000000000
+  PDP3: 0x0000000000000000
+  ELSP[0]:  pid 7120, seqno       fb:001e5e72+, prio 0, head 000038c8, tail 000039a0
+  ELSP[1]:  pid 0, seqno        6:00010a6c, prio 1025, head 00000568, tail 00000610
+  hung: 1
+  engine reset count: 0
+  Active context: YuanShen.exe[7120] prio 0, guilty 1 active 0, runtime total 1767623941395ns, avg 7737132ns
+  context timeline seqno 1990233
+HW status (rcs0) at 0x00000000_fedfe000
+[0000] 00000000 00000000 00000000 00000000
+[0010] 00000000 00000000 00000000 00000000
+[0020] 00000000 00000000 00000000 00000000
+
+--- hung batch decode at 0x3fa00000 (first 90 lines) ---
+line=6506
+batch (rcs0) at 0x00000007_3fa00000
+0x3fa00000:      0x7a000204: PIPE_CONTROL
+0x3fa00004:      0x00101000:    flags
+0x3fa00008:      0x00000000:    write address low
+0x3fa0000c:      0x00000000:    write address high
+0x3fa00010:      0x00000000:    write data low
+0x3fa00014:      0x00000000:    write data high
+0x3fa00018:      0x7a000204: PIPE_CONTROL
+0x3fa0001c:      0x00103001:    flags
+0x3fa00020:      0x00000000:    write address low
+0x3fa00024:      0x00000000:    write address high
+0x3fa00028:      0x00000000:    write data low
+0x3fa0002c:      0x00000000:    write data high
+0x3fa00030:      0x69041310: 3DSTATE_PIPELINE_SELECT
+Bad length 22 in STATE_BASE_ADDRESS, expected 6-10
+0x3fa00034:      0x61010014: STATE_BASE_ADDRESS
+Bad count in STATE_BASE_ADDRESS
+0x3fa00038:      0x00000041:    general state base address 0x00000040
+0x3fa0003c:      0x00000000:    surface state base not updated
+0x3fa00040:      0x00040000:    indirect state base not updated
+0x3fa00044:      0xc02e0041:    general state upper bound 0xc02e0040
+0x3fa00048:      0x00000000:    indirect state upper bound not updated
+0x3fa0008c:      0x7a000004: PIPE_CONTROL
+0x3fa00090:      0x0000040c:    flags
+0x3fa00094:      0x00000000:    write address low
+0x3fa00098:      0x00000000:    write address high
+0x3fa0009c:      0x00000000:    write data low
+0x3fa000a0:      0x00000000:    write data high
+0x3fa000a4:      0x791c0007: 3D UNKNOWN: 3d_965 opcode = 0x791c
+0x3fa000a8:      0xc75a7599: UNKNOWN
+0x3fa000ac:      0xb3dbad36: UNKNOWN
+0x3fa000b0:      0x2c42816e: UNKNOWN
+Bad length (10) in MI_STORE_DATA_INDEX, [3, 4]
+0x3fa000b4:      0x10eff408: MI_STORE_DATA_INDEX use per-process HWS,
+0x3fa000b8:      0xf1bf173d:    index
+0x3fa000bc:      0x53d97b95:    dword
+0x3fa000dc:      0x00000000: MI_NOOP
+0x3fa000e0:      0x7a000004: PIPE_CONTROL
+0x3fa000e4:      0x00000000:    flags
+0x3fa000e8:      0x00000000:    write address low
+0x3fa000ec:      0x00000000:    write address high
+0x3fa000f0:      0x00000000:    write data low
+0x3fa000f4:      0x00000000:    write data high
+0x3fa000f8:      0x11000001: MI_LOAD_REGISTER_IMM
+0x3fa000fc:      0x00004208:    dword 1
+0x3fa00100:      0x00000001:    dword 2
+0x3fa00104:      0x0e01c002: MI UNKNOWN
+0x3fa00108:      0x00000000: MI_NOOP
+0x3fa0010c:      0x00004208: MI_NOOP
+0x3fa00110:      0x00000000: MI_NOOP
+0x3fa00114:      0x7a000004: PIPE_CONTROL
+0x3fa00118:      0x0000c000:    flags
+0x3fa0011c:      0xffffa0c8:    write address low
+0x3fa00120:      0x0000effe:    write address high
+0x3fa00124:      0x00000000:    write data low
+0x3fa00128:      0x00000000:    write data high
+0x3fa0012c:      0x7a000004: PIPE_CONTROL
+0x3fa00130:      0x00004000:    flags
+0x3fa00134:      0xffffa0c0:    write address low
+0x3fa00138:      0x0000effe:    write address high
+0x3fa0013c:      0x00000001:    write data low
+0x3fa00140:      0x00000000:    write data high
+0x3fa00144:      0x7a000004: PIPE_CONTROL
+0x3fa00148:      0x0000c000:    flags
+0x3fa0014c:      0xffffa0d8:    write address low
+0x3fa00150:      0x0000effe:    write address high
+0x3fa00154:      0x00000000:    write data low
+0x3fa00158:      0x00000000:    write data high
+0x3fa0015c:      0x7a000004: PIPE_CONTROL
+0x3fa00160:      0x00004000:    flags
+0x3fa00164:      0xffffa0d0:    write address low
+0x3fa00168:      0x0000effe:    write address high
+0x3fa0016c:      0x00000001:    write data low
+0x3fa00170:      0x00000000:    write data high
+0x3fa00174:      0x7a000204: PIPE_CONTROL
+0x3fa00178:      0x00103001:    flags
+0x3fa0017c:      0x00000000:    write address low
+0x3fa00180:      0x00000000:    write address high
+0x3fa00184:      0x00000000:    write data low
+0x3fa00188:      0x00000000:    write data high
+0x3fa0018c:      0x7a000004: PIPE_CONTROL
+0x3fa00190:      0x00100002:    flags
+0x3fa00194:      0x00000000:    write address low
+0x3fa00198:      0x00000000:    write address high
+0x3fa0019c:      0x00000000:    write data low
+0x3fa001a0:      0x00000000:    write data high
+0x3fa001a4:      0x7a000004: PIPE_CONTROL
+0x3fa001a8:      0x00100200:    flags
+0x3fa001ac:      0x00000000:    write address low
+0x3fa001b0:      0x00000000:    write address high
+0x3fa001b4:      0x00000000:    write data low
